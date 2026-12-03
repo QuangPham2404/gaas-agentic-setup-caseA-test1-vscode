@@ -1,0 +1,8 @@
+#!/bin/bash
+#PBS -N gaas_setup_smoke
+#PBS -l select=1:ncpus=1
+#PBS -l walltime=00:02:00
+#PBS -j oe
+
+cd "$PBS_O_WORKDIR" || exit 1
+printf 'GAAS_SETUP_SMOKE_OK host=%s\n' "$(hostname)"

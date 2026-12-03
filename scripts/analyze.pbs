@@ -1,0 +1,10 @@
+#!/bin/bash
+#PBS -N sample_analysis
+#PBS -l select=1:ncpus=1
+#PBS -l walltime=00:02:00
+#PBS -j oe
+
+set -eu
+cd "$PBS_O_WORKDIR"
+python3 src/analyze.py --config config/experiment.json
+printf 'ANALYSIS_OK host=%s\n' "$(hostname)"

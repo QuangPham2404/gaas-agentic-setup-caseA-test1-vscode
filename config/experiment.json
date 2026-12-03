@@ -1,0 +1,5 @@
+{
+  "input": "examples/tiny_sample.csv",
+  "output": "outputs/latest_summary.json",
+  "scale": 1
+}
